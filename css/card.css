@@ -1,0 +1,60 @@
+/*======================================================
+Basic css style start here
+=======================================================*/
+* {
+  margin: 0px;
+  padding: 0px;
+  list-style-type: none;
+  font-family: "";
+  font-size: 16px;
+  line-height: 1.5rem;
+  box-sizing: border-box;
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0px auto;
+}
+/*======================================================
+Basic css style end here
+=======================================================*/
+.card-container {
+  display: flex;
+  flex-direction: row;
+  /* flex-wrap: wrap;
+  justify-content: center; */
+}
+.card-container .card {
+  width: 300px;
+  box-sizing: border-box;
+  padding: 35px 12px;
+  border-radius: 12px;
+}
+.card-container .card .card-body {
+  background-color: rgb(212, 209, 209);
+  border-radius: 12px;
+  padding: 8px;
+}
+.card-container .card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.card-container .card h3 {
+  margin: 12px 0px;
+  text-align: left;
+}
+.card-container .card p {
+  margin-bottom: 12px;
+  text-align: left;
+}
+.card-container .card button {
+  border: 1px solid #938c8c;
+  background-color: yellow;
+  padding: 12px 18px;
+  border-radius: 24px;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
